@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Desain Box Searching</title>
+    <style>
+      /* Gaya dasar untuk menempatkan box di tengah layar (Hanya untuk keperluan demo) */
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background-color: #f4f6f9;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+      }
+
+      /* Container utama untuk Box Searching */
+      .search-container {
+        background-color: #ffffff;
+        padding: 10px 15px;
+        border-radius: 30px; /* Membuat sudut box menjadi melengkung/oval */
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* Memberikan efek bayangan halus */
+        display: flex;
+        align-items: center;
+        width: 100%;
+        max-width: 450px; /* Batas lebar maksimal box */
+      }
+
+      /* Gaya untuk Input Kolom Pencarian */
+      .search-input {
+        border: none;
+        outline: none;
+        font-size: 16px;
+        padding: 10px;
+        flex-grow: 1; /* Membuat input mengisi ruang yang tersedia */
+        background: transparent;
+      }
+
+      /* Gaya untuk Tombol Cari */
+      .search-button {
+        background-color: #007bff; /* Warna biru primer */
+        color: white;
+        border: none;
+        outline: none;
+        padding: 10px 24px;
+        font-size: 14px;
+        font-weight: 600;
+        border-radius: 20px;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+      }
+
+      /* Efek saat tombol diarahkan oleh mouse (Hover) */
+      .search-button:hover {
+        background-color: #0056b3; /* Warna biru menjadi lebih gelap */
+      }
+    </style>
+  </head>
+  <body>
+    <form class="search-container" action="#" method="GET">
+      <input
+        type="text"
+        class="search-input"
+        placeholder="Cari sesuatu di sini..."
+        name="keyword"
+        required
+        autocomplete="off"
+      />
+
+      <button type="submit" class="search-button">Cari</button>
+    </form>
+  </body>
+</html>

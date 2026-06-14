@@ -1,0 +1,2 @@
+emoji di vscode tombol windows + .
+untuk sisipkan gamabr <img src="nama gambar.extension" wildt="berapa" height="berapa" style="vertical-aligh:vertical-aligh: middle;"
